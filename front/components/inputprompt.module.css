@@ -1,0 +1,53 @@
+.form{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+}
+
+.input{
+    width: 60vw;
+    font-family: 'Instrument Sans', sans-serif;
+    font-weight: 400;
+    background: rgba(134, 134, 134, 0.11);
+    border-radius: 0.5rem;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset;
+    backdrop-filter: blur(10.5px);
+    -webkit-backdrop-filter: blur(10.5px);
+    border: 1px solid rgba(134, 134, 134, 0.34);
+    color: white;
+    font-size: 1.5rem;
+    padding: 0.5rem 1rem;
+    text-align: end;
+}
+
+.input::placeholder{
+    font-family: 'Instrument Sans', sans-serif;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.input:focus {
+    outline: none;
+}
+
+.button{
+    background-color: rgba(255, 255, 255, 0.9);
+    box-shadow: rgba(0, 0, 0, 0.06) 0px 2px 4px 0px inset;
+    border: none;
+    height: 2rem;
+    aspect-ratio: 1/1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 1rem;
+    transition: background-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.button:hover {
+    background-color: rgba(255, 255, 255, 0.95);
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px;
+}
+
+.icon{
+    color: black;
+}

@@ -1,0 +1,60 @@
+.container{
+  font-family: 'Instrument Sans', sans-serif;
+  background: linear-gradient(146deg, #131314, #131314, #131314,  #1e063a, #0c0e38);
+  background-size: 240% 240%;
+  animation: gradient-animation 16s ease infinite;
+  color: white;
+  width: 100vw;
+  height: 100vh;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.inputWrapper{
+  position: absolute;
+  top: 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+}
+
+.title{
+    z-index: 0;
+    font-family: 'Instrument Serif', serif;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings: "opsz" 48;
+    color: rgba(255, 255, 255, 0.877);
+    font-size: 8rem;
+    line-height: 8rem;
+    letter-spacing: 0.1rem;
+    font-style: italic;
+    text-align: center;
+}
+
+.carouselWrapper{
+  position: relative; 
+  z-index: 3;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(13.9px);
+  border-radius: 16px;
+  overflow: visible; 
+}
