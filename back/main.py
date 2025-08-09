@@ -56,7 +56,6 @@ def top_movies(user_prompt):
         json_output = json.loads(json_text)
         return json_output
     except json.JSONDecodeError as e:
-        print("❌ Failed to parse JSON. Raw response:")
         print(json_text)
         print(f"Error: {e}")
         return None
