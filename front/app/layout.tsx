@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Instrument_Serif, Instrument_Sans } from "next/font/google";
 import "./globals.css";
+import { MovieSearchProvider } from "@/context/MovieSearchContext";
 
 const instrumentSans = Instrument_Sans({
   subsets: ["latin"],
@@ -28,7 +29,9 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${instrumentSans.className} ${instrumentSerif.className}`}>
-        {children}
+        <MovieSearchProvider>
+          {children}
+        </MovieSearchProvider>
       </body>
     </html>
   );
